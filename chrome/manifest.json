@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Torrent to RDT Client",
-  "version": "1.0",
+  "version": "1.1",
   "description": "Scrapes info hashes from torrent sites and sends them to your self-hosted RDT Client. Includes Real-Debrid cache check.",
   "permissions": [
     "storage"
