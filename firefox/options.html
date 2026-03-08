@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Torrent to RDT Client — Settings</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      padding: 16px;
+      min-width: 400px;
+      background: #0f1923;
+      color: #e0e0e0;
+    }
+    h2 { margin: 0 0 16px 0; font-size: 16px; color: #48dbfb; }
+    h3 { margin: 18px 0 8px 0; font-size: 13px; color: #7bed9f; border-top: 1px solid #1e2d3d; padding-top: 14px; }
+    label { display: block; margin-bottom: 4px; margin-top: 10px; font-size: 13px; color: #aaa; }
+    input[type="text"], input[type="password"] {
+      width: 100%; padding: 8px 10px; border: 1px solid #1e2d3d; border-radius: 6px;
+      background: #162231; color: #e0e0e0; font-size: 13px; box-sizing: border-box;
+    }
+    input:focus { outline: none; border-color: #48dbfb; }
+    .btn {
+      margin-top: 14px; padding: 8px 20px; border: none; border-radius: 6px;
+      cursor: pointer; font-size: 13px; font-weight: 600; background: #48dbfb; color: #0f1923;
+    }
+    .btn:hover { background: #3ac9e8; }
+    .status { margin-top: 10px; font-size: 12px; min-height: 18px; }
+    .hint { margin-top: 4px; font-size: 11px; color: #556; }
+    a { color: #48dbfb; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <h2>📡 Torrent to RDT Client</h2>
+
+  <label for="rdtServer">RDT Client Server URL</label>
+  <input type="text" id="rdtServer" placeholder="https://rdt.example.com">
+  <p class="hint">The full URL of your RDT Client instance (e.g. https://rdt.arrcee.com or http://192.168.1.111:6500)</p>
+
+  <label for="rdtUsername">Username</label>
+  <input type="text" id="rdtUsername" placeholder="Your RDT Client username">
+
+  <label for="rdtPassword">Password</label>
+  <input type="password" id="rdtPassword" placeholder="Your RDT Client password">
+
+  <h3>Optional — Real-Debrid Cache Check</h3>
+
+  <label for="rdApiKey">Real-Debrid API Key</label>
+  <input type="password" id="rdApiKey" placeholder="Paste your RD API key (optional)">
+  <p class="hint">Enables cache checking before sending. Get yours from <a href="https://real-debrid.com/apitoken" target="_blank">real-debrid.com/apitoken</a></p>
+
+  <button class="btn" id="saveBtn">Save & Test</button>
+  <p class="status" id="status"></p>
+
+  <script src="options.js"></script>
+</body>
+</html>
